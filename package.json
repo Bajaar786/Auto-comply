@@ -1,0 +1,45 @@
+{
+  "name": "auto-comply",
+  "version": "1.0.0",
+  "description": "Real-Time Regulatory Compliance System on Qubic",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node scripts/setup-and-deploy.js",
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy-qubic.js --network polygon-mumbai",
+    "deploy:polygon": "hardhat run scripts/deploy-qubic.js --network polygon-mumbai",
+    "deploy:arbitrum": "hardhat run scripts/deploy-qubic.js --network arbitrum-sepolia",
+    "deploy:base": "hardhat run scripts/deploy-qubic.js --network base-sepolia",
+    "deploy:local": "hardhat run scripts/deploy.js --network hardhat",
+    "verify": "hardhat run scripts/verify.js --network polygon-mumbai",
+    "test-tx": "node scripts/test-tx.js",
+    "serve": "http-server frontend -p 8080",
+    "nostromo:setup": "node scripts/nostromo-setup.js"
+  },
+  "keywords": [
+    "qubic",
+    "compliance",
+    "blockchain",
+    "defi",
+    "regulatory",
+    "nostromo"
+  ],
+  "author": "Auto-Comply Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@nomiclabs/hardhat-etherscan": "^3.1.7",
+    "@nomiclabs/hardhat-waffle": "^2.0.6",
+    "chai": "^4.3.10",
+    "dotenv": "^16.3.1",
+    "ethereum-waffle": "^4.0.10",
+    "ethers": "^5.7.2",
+    "hardhat": "^2.19.4"
+  },
+  "dependencies": {
+    "@ardata-tech/qubic-js": "^1.0.1",
+    "axios": "^1.6.2",
+    "http-server": "^14.1.1"
+  }
+}
